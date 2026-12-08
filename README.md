@@ -26,3 +26,9 @@ The goal is to build a complete environment on a single personal computer using 
 ## About the configuration files
 
 This repository does not include passwords, private keys or any sensitive data. Configuration files are sanitized and use placeholder values.
+
+## References
+
+- Taboada Gómez, E. (2024). *Proxmox. Curso práctico*. RA-MA Editorial.
+- [Proxmox VE Administration Guide](https://pve.proxmox.com/pve-docs/)
+- [Proxmox VE Wiki: Network Configuration](https://pve.proxmox.com/wiki/Network_Configuration)
