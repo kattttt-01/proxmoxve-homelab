@@ -56,7 +56,7 @@ All three properties must be `True`.
 
 With the VM powered off, go to **Settings → System → Processor** and tick **Nested VT-x/AMD-V**.
 
-![Nested VT-x setting](screenshots/08-nested-vtx-setting.png)
+![Nested VT-x setting](vtest2.png)
 
 If the option is greyed out or cannot be selected, it can be forced from PowerShell (replace `pve` with the name of the VM) and then checked:
 
