@@ -67,7 +67,7 @@ If the option is greyed out or cannot be selected, it can be forced from PowerSh
 
 The output must show `Nested VT-x/AMD-V: enabled` and `Nested Paging: enabled`.
 
-![Nested virtualization forced from PowerShell](screenshots/09-nested-powershell.png)
+![Nested virtualization forced from PowerShell](vtest3.png)
 
 ### 3. Download the Proxmox VE ISO
 
