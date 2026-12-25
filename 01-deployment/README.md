@@ -77,13 +77,9 @@ Download the *Proxmox VE 9.3 ISO Installer* (version 9.3-1, 1.80 GB) from the of
 Get-FileHash "<path-to-iso>" -Algorithm SHA256
 ```
 
-![ISO download](screenshots/10-iso-download.png)
-
 ### 4. Create the virtual machine
 
 Create a new VM with the settings listed in the [Environment](#environment) section and attach the ISO as optical drive. Nested virtualization must be enabled before the first boot.
-
-![VM settings](screenshots/01-vm-settings.png)
 
 ### 5. Install Proxmox VE
 
@@ -100,7 +96,7 @@ Boot from the ISO and follow the installer. The values used were:
 
 The `root` password and an e-mail address are also requested. Review the summary and start the installation.
 
-![Installer summary](screenshots/02-installer-summary.png)
+![Installer summary](summary.png)
 
 ### 6. Access the web interface
 
