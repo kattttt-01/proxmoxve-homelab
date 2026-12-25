@@ -50,13 +50,13 @@ Get-CimInstance Win32_Processor | Select-Object Name, VirtualizationFirmwareEnab
 
 All three properties must be `True`.
 
-![Virtualization check](virtualizationtest.png)
+![Virtualization check](vtest2.png)
 
 ### 2. Enable nested virtualization in VirtualBox
 
 With the VM powered off, go to **Settings → System → Processor** and tick **Nested VT-x/AMD-V**.
 
-![Nested VT-x setting](vtest2.png)
+![Nested VT-x setting](virtualizationtest.png)
 
 If the option is greyed out or cannot be selected, it can be forced from PowerShell (replace `pve` with the name of the VM) and then checked:
 
