@@ -108,7 +108,7 @@ https://192.168.1.142:8006
 
 The browser shows a certificate warning because the certificate is self-signed. Accept it and log in as `root` (realm *Linux PAM*).
 
-![Proxmox web interface](screenshots/03-web-login.png)
+![Proxmox web interface](pvewebinterface.png)
 
 ### 7. Post-installation configuration
 
@@ -121,9 +121,9 @@ Without a subscription, the enterprise repository must be replaced by the free o
 
 The interface shows a warning on the no-subscription repository because it is not intended for production use. It is acceptable for a lab.
 
-![Repositories](screenshots/04-repositories.png)
+![Repositories](repositoriesnosub.png)
 
-![System up to date](screenshots/11-system-update.png)
+![System up to date](systemuptodate.png)
 
 ### 8. Create the first container (LXC)
 
