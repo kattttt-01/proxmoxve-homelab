@@ -50,7 +50,7 @@ Get-CimInstance Win32_Processor | Select-Object Name, VirtualizationFirmwareEnab
 
 All three properties must be `True`.
 
-![Virtualization check](vtest2.png)
+![Virtualization check](vtest3.png)
 
 ### 2. Enable nested virtualization in VirtualBox
 
