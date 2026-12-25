@@ -56,7 +56,7 @@ All three properties must be `True`.
 
 With the VM powered off, go to **Settings → System → Processor** and tick **Nested VT-x/AMD-V**.
 
-![Nested VT-x setting](virtualizationtest.png)
+![Nested VT-x setting](vtest2.png)
 
 If the option is greyed out or cannot be selected, it can be forced from PowerShell (replace `pve` with the name of the VM) and then checked:
 
@@ -67,7 +67,7 @@ If the option is greyed out or cannot be selected, it can be forced from PowerSh
 
 The output must show `Nested VT-x/AMD-V: enabled` and `Nested Paging: enabled`.
 
-![Nested virtualization forced from PowerShell](vtest3.png)
+![Nested virtualization forced from PowerShell](virtualizationtest.png)
 
 ### 3. Download the Proxmox VE ISO
 
