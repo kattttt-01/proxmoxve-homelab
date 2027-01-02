@@ -96,8 +96,6 @@ Boot from the ISO and follow the installer. The values used were:
 
 The `root` password and an e-mail address are also requested. Review the summary and start the installation.
 
-![Installer summary](summary.png)
-
 ### 6. Access the web interface
 
 After rebooting, open the following address in the browser of the host machine:
